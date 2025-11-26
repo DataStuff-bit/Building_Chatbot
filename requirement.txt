@@ -1,0 +1,39 @@
+# Core LLM + GenAI
+openai
+transformers
+sentence-transformers
+accelerate
+bitsandbytes
+
+# Vector DB + RAG
+faiss-cpu
+langchain
+langchain_groq
+langchain-community
+langgraph
+langchain_openai
+langchain_core
+langserve
+# Backend (API)
+fastapi
+uvicorn
+
+# Data & Utilities
+numpy
+pandas
+python-dotenv
+pydantic
+
+# PDFs / OCR / Tokenization
+pypdf
+pymupdf
+tiktoken
+
+# Hugging Face
+huggingface_hub
+
+# Optional GPU support (skip if CPU only)
+torch
+torchvision
+torchaudio
+ipykernel 
